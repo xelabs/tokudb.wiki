@@ -7,4 +7,3 @@ The fork is based on Percona Server 5.7 with many new features, includes:
 * Add zstd compression algorithm as default row_format [TODO]
 * tokudb_cache_size configuration option can be set dynamically [TODO]
 * Import/Export TokuDB tablespace [TODO]
-* TokuDB FULLTEXT Indexes [TODO]
