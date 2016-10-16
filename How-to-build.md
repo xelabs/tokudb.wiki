@@ -1,0 +1,21 @@
+### Summary
+Build is same as Percona Server 5.7, the details please refer to:   
+https://www.percona.com/doc/percona-server/5.7/installation.html
+
+### Compiling
+```
+cmake .\
+  -DCMAKE_BUILD_TYPE=RelWithDebInfo\
+  -DBUILD_CONFIG=mysql_release\
+  -DFEATURE_SET=community\
+  -DWITH_EMBEDDED_SERVER=OFF\
+  -DTOKUDB_VERSION=7.5.6\
+  -DWITH_BOOST=extra/boost/boost_1_59_0.tar.gz\
+  -DCMAKE_INSTALL_PREFIX=<your-install-dir>
+make -j8
+```
+
+### Installation
+```
+make install
+```
