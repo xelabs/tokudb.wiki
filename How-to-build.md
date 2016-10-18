@@ -14,7 +14,7 @@ cmake .\
   -DFEATURE_SET=community\
   -DWITH_EMBEDDED_SERVER=OFF\
   -DTOKUDB_VERSION=7.5.6\
-  -DBUILD_TESTING=OFF、
+  -DBUILD_TESTING=OFF\
   -DWITH_BOOST=extra/boost/boost_1_59_0.tar.gz\
   -DCMAKE_INSTALL_PREFIX=<your-install-dir>
 make -j8
