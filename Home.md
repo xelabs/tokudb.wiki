@@ -4,7 +4,7 @@ The fork is based on Percona Server 5.7 with many new features, includes:
 * [feature] Built in TokuDB storage engine by default [#e6b2987](https://github.com/BohuTANG/tokudb/commit/e6b298791ff71149801b2c3d262ae9c87a87fe56) [**DONE**]
 * [feature] Add TokuDB row operations to measure the performance [#1](https://github.com/BohuTANG/tokudb/issues/1) [**DONE**]
 * [feature] Support TokuDB in Percona XtraBackup [**DONE**]
-* [feature] Add zstd compression algorithm as default row_format [**TODO**]
+* [feature] Add zstd compression algorithm as default row_format [#2](https://github.com/BohuTANG/tokudb/issues/2) [**DONE**]
 * [feature] tokudb_cache_size configuration can be set dynamically [**TODO**]
 * [feature] Import/Export TokuDB tablespace [**TODO**]
 * [feature/bug/performance] Let me know...
