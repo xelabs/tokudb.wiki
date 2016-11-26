@@ -4,7 +4,7 @@ https://www.percona.com/doc/percona-server/5.7/installation.html
 
 ### Compiling
 ```
-git clone https://github.com/BohuTANG/tokudb
+git clone https://github.com/XeLabs/tokudb
 cd  tokudb
 git submodule init
 git submodule update
