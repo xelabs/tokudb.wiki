@@ -20,7 +20,21 @@ cmake .\
 make -j8
 ```
 
+### Compiling for debugging
+
+```
+cmake .\
+  -DCMAKE_BUILD_TYPE=Debug\
+... ...
+```
+
 ### Installation
 ```
 make install
+```
+
+### Install Database
+```
+$./bin/mysqld --defaults-file=[your-my-cnf] --initialize-insecure
+$ mysql -uroot -h127.0.0.1
 ```
