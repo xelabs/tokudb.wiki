@@ -18,6 +18,7 @@ cmake ..\
   -DWITH_EMBEDDED_SERVER=OFF\
   -DTOKUDB_VERSION=7.5.6\
   -DBUILD_TESTING=OFF\
+  -DWITHOUT_ROCKSDB=ON\
   -DWITH_BOOST=../extra/boost/boost_1_59_0.tar.gz\
   -DCMAKE_INSTALL_PREFIX=<your-install-dir>
 make -j8
@@ -35,6 +36,7 @@ cmake ..\
   -DWITH_EMBEDDED_SERVER=OFF\
   -DTOKUDB_VERSION=7.5.6\
   -DBUILD_TESTING=OFF\
+  -DWITHOUT_ROCKSDB=ON\
   -DWITH_BOOST=../extra/boost/boost_1_59_0.tar.gz\
   -DCMAKE_INSTALL_PREFIX=<your-install-dir>
 ```
