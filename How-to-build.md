@@ -8,14 +8,17 @@ git clone https://github.com/XeLabs/tokudb
 cd  tokudb
 git submodule init
 git submodule update
-cmake .\
+
+mkdir build
+cd build
+cmake ..\
   -DCMAKE_BUILD_TYPE=RelWithDebInfo\
   -DBUILD_CONFIG=mysql_release\
   -DFEATURE_SET=community\
   -DWITH_EMBEDDED_SERVER=OFF\
   -DTOKUDB_VERSION=7.5.6\
   -DBUILD_TESTING=OFF\
-  -DWITH_BOOST=extra/boost/boost_1_59_0.tar.gz\
+  -DWITH_BOOST=../extra/boost/boost_1_59_0.tar.gz\
   -DCMAKE_INSTALL_PREFIX=<your-install-dir>
 make -j8
 ```
