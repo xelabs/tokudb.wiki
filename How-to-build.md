@@ -26,9 +26,17 @@ make -j8
 ### Compiling for debugging
 
 ```
-cmake .\
+mkdir build
+cd build
+cmake ..\
   -DCMAKE_BUILD_TYPE=Debug\
-... ...
+  -DBUILD_CONFIG=mysql_release\
+  -DFEATURE_SET=community\
+  -DWITH_EMBEDDED_SERVER=OFF\
+  -DTOKUDB_VERSION=7.5.6\
+  -DBUILD_TESTING=OFF\
+  -DWITH_BOOST=../extra/boost/boost_1_59_0.tar.gz\
+  -DCMAKE_INSTALL_PREFIX=<your-install-dir>
 ```
 
 ### Installation
