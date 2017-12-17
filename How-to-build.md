@@ -8,7 +8,14 @@ git clone https://github.com/XeLabs/tokudb
 cd  tokudb
 git submodule init
 git submodule update
-
+```
+The lazy way:
+```
+cd xelabs
+bash build.sh
+```
+or 
+```
 mkdir build
 cd build
 cmake ..\
