@@ -6,7 +6,7 @@ The fork is based on Percona Server 5.7 with many new features, includes:
 * [feature] Support TokuDB in Percona XtraBackup [**DONE**]
 * [feature] Add zstd compression algorithm as default row_format [#2](https://github.com/BohuTANG/tokudb/issues/2) [**DONE**]
 * [performace] Avoid fsync when binlog_group_commit is true　[#58e61b8](https://github.com/BohuTANG/tokudb/commit/58e61b8aaf9c5cc4d1c5fceda475afde661280e8) [**DONE**]
-* [bugfix] tokudb: fixup 'ALTER TABLE ADD COLUMN DATE TIME DEFAULT CURRENT_TIMESTAMP' default value null [#d4953aa](https://github.com/XeLabs/tokudb/commit/d4953aa7f97fd985c6cd9e7935e9f5a818a292ff)
+* [bugfix] fixup 'ALTER TABLE ADD COLUMN DATE TIME DEFAULT CURRENT_TIMESTAMP' default value null [#d4953aa](https://github.com/XeLabs/tokudb/commit/d4953aa7f97fd985c6cd9e7935e9f5a818a292ff) [**DONE**]
 * [feature] tokudb_cache_size configuration can be set dynamically [**TODO**]
 * [feature] Import/Export TokuDB tablespace [**TODO**]
 * [feature/bug/performance] Let me know...
