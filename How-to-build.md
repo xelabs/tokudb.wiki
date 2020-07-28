@@ -10,7 +10,7 @@ libpam-dev socat
 ```
 
 ```
-git clone https://github.com/XeLabs/tokudb
+git clone https://github.com/xelabs/tokudb
 cd  tokudb
 git submodule update --init
 ```
