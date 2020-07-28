@@ -4,6 +4,12 @@ https://www.percona.com/doc/percona-server/5.7/installation.html
 
 ### Compiling
 ```
+sudo apt-get install -y git scons gcc g++ openssl check cmake bison \
+libboost-all-dev libasio-dev libaio-dev libncurses5-dev libreadline-dev \
+libpam-dev socat
+```
+
+```
 git clone https://github.com/XeLabs/tokudb
 cd  tokudb
 git submodule update --init
