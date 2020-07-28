@@ -6,8 +6,7 @@ https://www.percona.com/doc/percona-server/5.7/installation.html
 ```
 git clone https://github.com/XeLabs/tokudb
 cd  tokudb
-git submodule init
-git submodule update
+git submodule update --init
 ```
 The lazy way:
 ```
